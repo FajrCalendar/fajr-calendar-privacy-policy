@@ -1,29 +1,29 @@
-# Privacy Policy — Fajr Calendar for Android
+# Privacy Policy — BlessFlow for Android
 
-_Last updated: 23 November 2026_
+_Last updated: 13 December 2026_
 
-_This policy applies to the **Fajr Calendar: Prayers Sync** app for **Android**, distributed through Google Play._
+_This policy applies to the **BlessFlow: AI Day Planner** app (formerly **Fajr Calendar**) for **Android**, distributed through Google Play._
 
 ## Introduction
 
-Blink22 built the **Fajr Calendar: Prayers Sync** app as an application with free options and optional auto-renewable subscription plans. This Privacy Policy explains what information the Android app collects, how it is used, and the choices available to you. By using the app you agree to the practices described in this policy. We will not share your information beyond what is described here.
+Blink22 built the **BlessFlow: AI Day Planner** app as an application with free options and optional auto-renewable subscription plans. This Privacy Policy explains what information the Android app collects, how it is used, and the choices available to you. By using the app you agree to the practices described in this policy. We will not share your information beyond what is described here.
 
 If you have questions, contact us at the address at the bottom of this page.
 
 ## Information Collection and Use
 
-To provide its core functionality — syncing Islamic prayer times into your personal calendar, helping you plan around them, and tracking your habits — Fajr Calendar collects the following information:
+To provide its core functionality — syncing Islamic prayer times into your personal calendar, helping you plan around them, and tracking your habits — BlessFlow collects the following information:
 
 ### Account information
 
-When you sign in with your Google or Microsoft account, the app receives your **name, email address, and profile picture URL** from the chosen provider. These are stored on our servers and associated with your Fajr Calendar account so that we can authenticate you on subsequent sessions and personalize your experience.
+When you sign in with your Google or Microsoft account, the app receives your **name, email address, and profile picture URL** from the chosen provider. These are stored on our servers and associated with your BlessFlow account so that we can authenticate you on subsequent sessions and personalize your experience.
 
 ### Calendar data
 
 The app accesses your Google Calendar or Microsoft Outlook Calendar on your behalf via the official Google Calendar API and Microsoft Graph API. To enable prayer time sync and event creation:
 
 - We read calendar metadata (event titles, start/end times, busy status) needed to display your schedule and avoid overlap with prayer events. This data is read directly from Google or Microsoft and is **not** stored on our servers.
-- When you create an event from inside Fajr Calendar, the event details you enter (title, start and end times, color, busy status, and any guest email addresses you add) are sent through our servers only to relay the creation request to Google Calendar or Microsoft Graph on your behalf. We do **not** retain event content on our servers after the request is completed.
+- When you create an event from inside BlessFlow, the event details you enter (title, start and end times, color, busy status, and any guest email addresses you add) are sent through our servers only to relay the creation request to Google Calendar or Microsoft Graph on your behalf. We do **not** retain event content on our servers after the request is completed.
 - To keep your agenda readable while offline, the app may keep a copy of recently viewed events in **encrypted storage on your own device**. This on-device cache never leaves your device and is cleared when you sign out or delete your account.
 - We do **not** sell or share your calendar content with third parties for advertising.
 
@@ -43,15 +43,15 @@ We store your preferences — calculation method, madhab, prayer reminders, lang
 
 ### Habits
 
-When you use Habits, the habits you create are stored on our servers and associated with your Fajr Calendar account, so that they stay in sync across your devices. This includes each habit's name, emoji, description, category, color, schedule, goal and unit, reminder times, checklist steps, whether it is paused, and your daily progress (the value you reached each day, whether it was completed, and when). If a habit is linked to Health Connect, we also store which kind of health data it is linked to (for example "steps" or "water"); see *Health Connect* below.
+When you use Habits, the habits you create are stored on our servers and associated with your BlessFlow account, so that they stay in sync across your devices. This includes each habit's name, emoji, description, category, color, schedule, goal and unit, reminder times, checklist steps, whether it is paused, and your daily progress (the value you reached each day, whether it was completed, and when). If a habit is linked to Health Connect, we also store which kind of health data it is linked to (for example "steps" or "water"); see *Health Connect* below.
 
 A copy of your habits is kept on your device so that Habits works offline. Habit progress can also appear in home-screen widgets and in notifications on your device; these are drawn on your device and are not sent anywhere. If you turn on calendar sync for Habits, our servers add your scheduled habits to the calendar you connected, as described under *Calendar data*.
 
 ### Health Connect
 
-Fajr Calendar can link a habit to **Health Connect**, Android's on-device store for health and fitness data, so that the habit's progress fills in from data you or your other apps have recorded (for example, steps from your fitness tracker), and so that what you log in Fajr Calendar is saved to Health Connect too. Linking is optional and happens only when you turn on **Health Connect Sync** for a habit.
+BlessFlow can link a habit to **Health Connect**, Android's on-device store for health and fitness data, so that the habit's progress fills in from data you or your other apps have recorded (for example, steps from your fitness tracker), and so that what you log in BlessFlow is saved to Health Connect too. Linking is optional and happens only when you turn on **Health Connect Sync** for a habit.
 
-**What Fajr Calendar accesses.** Fajr Calendar asks Health Connect only for the data types used by the habits you have linked, and you choose what to allow on Health Connect's own permission screen. The data types it can request are:
+**What BlessFlow accesses.** BlessFlow asks Health Connect only for the data types used by the habits you have linked, and you choose what to allow on Health Connect's own permission screen. The data types it can request are:
 
 | Data type | Read | Write | Used for |
 |---|---|---|---|
@@ -69,12 +69,12 @@ Fajr Calendar can link a habit to **Health Connect**, Android's on-device store 
 
 **How it is used.**
 
-- **Reading:** for each linked habit, Fajr Calendar reads only that habit's data type. While the app is open, it reads the days in the habit's current goal period. If you also allow **background access**, Fajr Calendar reads a linked habit's data about every 15 minutes while the app is closed, only for today and yesterday, so that the habit's progress, your home-screen widgets and progress notification, and your other signed-in devices stay up to date. Background reads run only while at least one habit is linked and background access is granted, and stop when you sign out, delete your account, or turn background access off in **Health Connect → App permissions → Fajr Calendar → Additional access**. Fajr Calendar does not request access to data older than 30 days.
-- **Writing:** when you log progress on a linked habit in Fajr Calendar (for example, one glass of water), that entry is written to Health Connect as a Fajr Calendar record. Resetting a day removes only the records Fajr Calendar wrote for that habit and day; data written by other apps is never changed or deleted.
+- **Reading:** for each linked habit, BlessFlow reads only that habit's data type. While the app is open, it reads the days in the habit's current goal period. If you also allow **background access**, BlessFlow reads a linked habit's data about every 15 minutes while the app is closed, only for today and yesterday, so that the habit's progress, your home-screen widgets and progress notification, and your other signed-in devices stay up to date. Background reads run only while at least one habit is linked and background access is granted, and stop when you sign out, delete your account, or turn background access off in **Health Connect → App permissions → BlessFlow → Additional access**. BlessFlow does not request access to data older than 30 days.
+- **Writing:** when you log progress on a linked habit in BlessFlow (for example, one glass of water), that entry is written to Health Connect as a BlessFlow record. Resetting a day removes only the records BlessFlow wrote for that habit and day; data written by other apps is never changed or deleted.
 - **What leaves your device:** the health records themselves stay in Health Connect on your device. What is sent to our servers is your habit's daily progress, which can include the total read from Health Connect (for example, "6,200 steps on 28 October"), together with the linked data type. This is what keeps the habit's history, statistics and streaks the same on all of your devices.
 - Health Connect data is **not** sent to Google Analytics for Firebase or Firebase Crashlytics, and is not shared with any third party.
 
-**Your choices.** You can stop sharing at any time by turning off Health Connect Sync for a habit, or by removing Fajr Calendar's access in Health Connect (**Health Connect → App permissions → Fajr Calendar**). From the same screen you can delete the data Fajr Calendar has written to Health Connect. Deleting your Fajr Calendar account does not delete data stored in Health Connect, which stays under your control on your device; see *Account Deletion*.
+**Your choices.** You can stop sharing at any time by turning off Health Connect Sync for a habit, or by removing BlessFlow's access in Health Connect (**Health Connect → App permissions → BlessFlow**). From the same screen you can delete the data BlessFlow has written to Health Connect. Deleting your BlessFlow account does not delete data stored in Health Connect, which stays under your control on your device; see *Account Deletion*.
 
 ### Subscription information
 
@@ -122,13 +122,13 @@ We may also disclose information when required by law, to enforce our terms, to 
 
 ## Google API Services User Data Policy
 
-Fajr Calendar's use and transfer of information received from Google APIs to any other app adheres to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the **Limited Use** requirements.
+BlessFlow's use and transfer of information received from Google APIs to any other app adheres to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the **Limited Use** requirements.
 
 Specifically, data obtained from the Google Calendar and Google People APIs is used only to provide and improve the user-facing features described in this policy; it is not transferred to others except as necessary to provide those features, to comply with applicable law, or as part of a merger or acquisition; it is not used for advertising of any kind; and no humans read this data except with your explicit consent, to comply with applicable law, or where the data is aggregated and anonymized for security or abuse-prevention purposes.
 
 ## Health Connect Permissions Policy
 
-Fajr Calendar's use of information received from Health Connect adheres to the [Health Connect Permissions policy](https://support.google.com/googleplay/android-developer/answer/9888170), including the **Limited Use** requirements.
+BlessFlow's use of information received from Health Connect adheres to the [Health Connect Permissions policy](https://support.google.com/googleplay/android-developer/answer/9888170), including the **Limited Use** requirements.
 
 Specifically, data obtained from Health Connect is used only to provide the Habits features described in this policy that you can see in the app; it is not transferred to others except with your consent, to comply with applicable law, for security purposes, or as part of a merger or acquisition; it is not sold, not shared with advertising platforms or data brokers, and not used for advertising, for credit or lending decisions, or for any other purpose; and no humans read this data except with your explicit consent, to comply with applicable law, or for security purposes.
 
@@ -170,21 +170,21 @@ Requested only when you link a habit to Health Connect, and only for that habit'
 | `health.READ_MINDFULNESS` / `health.WRITE_MINDFULNESS` | Mindful-minutes habits |
 | `health.READ_HEALTH_DATA_IN_BACKGROUND` | Keep linked habits' progress up to date while the app is closed. Requested only together with a habit link, and only where your device's Health Connect supports background reads. |
 
-Fajr Calendar does not request access to Health Connect data older than 30 days.
+BlessFlow does not request access to Health Connect data older than 30 days.
 
 All permissions are optional except those strictly required for the feature you are using. The app will continue to function in reduced form if you decline any optional permission.
 
 ## Account Deletion
 
-You can delete your Fajr Calendar account at any time directly from inside the app, under **Profile → Delete Account**. Deleting your account:
+You can delete your BlessFlow account at any time directly from inside the app, under **Settings → Delete Account** (open the menu on the Planner, then tap the settings icon next to your name). Deleting your account:
 
 - Removes your profile, app preferences, and saved settings from our servers.
 - Removes your habits, their history and progress, and their Health Connect links from our servers, and clears the copy kept on your device.
-- Stops Fajr Calendar's background reads from Health Connect.
+- Stops BlessFlow's background reads from Health Connect.
 - Revokes the OAuth tokens we hold for your Google or Microsoft account.
 - Removes prayer events created by the app from your connected calendar.
 
-Account deletion is permanent and cannot be undone. Events you created manually in your own calendar are not deleted — those remain under your control in Google or Microsoft. Data in **Health Connect** is not deleted either, because it is stored by Android on your device, not by Fajr Calendar. You can delete the records Fajr Calendar wrote there under **Health Connect → App permissions → Fajr Calendar**.
+Account deletion is permanent and cannot be undone. Events you created manually in your own calendar are not deleted — those remain under your control in Google or Microsoft. Data in **Health Connect** is not deleted either, because it is stored by Android on your device, not by BlessFlow. You can delete the records BlessFlow wrote there under **Health Connect → App permissions → BlessFlow**.
 
 If you have an active subscription, you may need to cancel it separately in the Google Play Store under **Payments & subscriptions → Subscriptions**.
 
@@ -202,13 +202,13 @@ You can request a copy of your data, or request its earlier deletion, including 
 
 ## Subscriptions
 
-Fajr Calendar offers optional auto-renewable subscriptions. Subscriptions automatically renew unless auto-renew is turned off before the end of the current billing period. Payment is charged to the payment method on your Google account at confirmation of purchase.
+BlessFlow offers optional auto-renewable subscriptions. Subscriptions automatically renew unless auto-renew is turned off before the end of the current billing period. Payment is charged to the payment method on your Google account at confirmation of purchase.
 
 You can manage and cancel subscriptions in the Google Play Store under **Payments & subscriptions → Subscriptions**. Refund requests are handled by Google Play in accordance with the Google Play refund policy.
 
 ## Children's Privacy
 
-Fajr Calendar is not directed to children under 13 and we do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal information, please contact us and we will promptly delete it.
+BlessFlow is not directed to children under 13 and we do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal information, please contact us and we will promptly delete it.
 
 ## Security
 

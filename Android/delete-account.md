@@ -1,15 +1,15 @@
-# Delete Your Account — Fajr Calendar for Android
+# Delete Your Account — BlessFlow for Android
 
-_Last updated: 29 October 2026_
+_Last updated: 13 December 2026_
 
-_This page applies to the **Fajr Calendar: Prayers Sync** app for **Android**, published on Google Play by **Blink22**._
+_This page applies to the **BlessFlow: AI Day Planner** app (formerly **Fajr Calendar**) for **Android**, published on Google Play by **Blink22**._
 
-This page explains how to delete your Fajr Calendar account and the data associated with it, whether or not you still have the app installed. For full details on the data the app collects, see the [Android Privacy Policy](privacy-policy.md).
+This page explains how to delete your BlessFlow account and the data associated with it, whether or not you still have the app installed. For full details on the data the app collects, see the [Android Privacy Policy](privacy-policy.md).
 
 ## Option 1 — Delete from inside the app
 
-1. Open **Fajr Calendar** and go to the **Profile** tab.
-2. Tap **Delete Account**.
+1. Open **BlessFlow**, open the menu on the **Planner**, and tap the settings icon next to your name.
+2. Scroll to the bottom of **Settings** and tap **Delete Account**.
 3. Review the summary of what will be removed and confirm.
 
 Your account is deleted immediately and you are signed out.
@@ -20,12 +20,12 @@ If you have uninstalled the app, or cannot sign in, send an email to:
 
 **developer@blink22.com**
 
-- Use the subject line **"Delete my Fajr Calendar account"**.
+- Use the subject line **"Delete my BlessFlow account"**.
 - Send it from the Google or Microsoft email address you used to sign in, so that we can verify the request belongs to you.
 
 We will delete your account and confirm by reply within **30 days** of receiving the request.
 
-You can also reach us through our support page: **https://fajrcalendar.com/support**
+You can also reach us through our support page: **https://blessflow.ai/support**
 
 ## What is deleted
 
@@ -44,7 +44,7 @@ Crash reports previously sent to Firebase Crashlytics, and usage analytics previ
 ## What is kept
 
 - **Events you created manually** in your Google or Outlook calendar are yours and are not touched.
-- **Data in Health Connect** is stored by Android on your device, not by Fajr Calendar, so deleting your account does not remove it. This includes the entries Fajr Calendar wrote there when you logged progress on a linked habit. To delete them, open **Health Connect → App permissions → Fajr Calendar** and choose to delete Fajr Calendar's data; the same screen removes Fajr Calendar's access.
+- **Data in Health Connect** is stored by Android on your device, not by BlessFlow, so deleting your account does not remove it. This includes the entries BlessFlow wrote there when you logged progress on a linked habit. To delete them, open **Health Connect → App permissions → BlessFlow** and choose to delete BlessFlow's data; the same screen removes BlessFlow's access.
 - **Your Google Play subscription** is managed by Google, not by us. Deleting your account does **not** cancel it. Cancel it in the Google Play app under **Payments & subscriptions → Subscriptions** to stop future charges.
 - Records we are legally required to retain, if any, are kept only for as long as the law requires.
 
